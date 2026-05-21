@@ -1,2 +1,103 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+@import "tailwindcss";
+
+@variant dark (false);
+
+@theme {
+  --preflight: false; /* Safeguards Ionic component styles */
+
+  --color-primary: #f472b6;
+  --color-secondary: #fda4af;
+  --color-tertiary: #fbcfe8;
+
+  --color-primary-foreground: #ffffff;
+
+  --color-surface-content: #fffaf9;
+  --color-surface: #fff8f7;
+  --color-surface-container: #fef0f1;
+  --color-surface-dim: #e4d7d8;
+  --color-surface-text: #201a1a;
+  --color-surface-text-variant: #534344;
+  --color-outline-variant: #d8c2c2;
+
+  --color-neutral: var(--color-surface-text-variant);
+}
+
+:root {
+  --ion-color-primary: #f472b6;
+  --ion-color-primary-rgb: 244, 114, 182;
+  --ion-color-primary-contrast: #000000;
+  --ion-color-primary-contrast-rgb: 0, 0, 0;
+  --ion-color-primary-shade: #d764a0;
+  --ion-color-primary-tint: #f580bd;
+
+  --ion-color-secondary: #fda4af;
+  --ion-color-secondary-rgb: 253, 164, 175;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #df909a;
+  --ion-color-secondary-tint: #fdadb7;
+
+  --ion-color-tertiary: #fbcfe8;
+  --ion-color-tertiary-rgb: 251, 207, 232;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-contrast-rgb: 0, 0, 0;
+  --ion-color-tertiary-shade: #ddb6cc;
+  --ion-color-tertiary-tint: #fbd4ea;
+
+  --ion-color-success: #2dd55b;
+  --ion-color-success-rgb: 45, 213, 91;
+  --ion-color-success-contrast: #000000;
+  --ion-color-success-contrast-rgb: 0, 0, 0;
+  --ion-color-success-shade: #28bb50;
+  --ion-color-success-tint: #42d96b;
+
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  --ion-color-danger: #c5000f;
+  --ion-color-danger-rgb: 197, 0, 15;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #ad000d;
+  --ion-color-danger-tint: #cb1a27;
+
+  --ion-color-light: #f6f8fc;
+  --ion-color-light-rgb: 246, 248, 252;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d8dade;
+  --ion-color-light-tint: #f7f9fc;
+
+  --ion-color-medium: #534344;
+  --ion-color-medium-rgb: 83, 67, 68;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #493b3c;
+  --ion-color-medium-tint: #645657;
+
+  --ion-color-dark: #201a1a;
+  --ion-color-dark-rgb: 32, 26, 26;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1c1717;
+  --ion-color-dark-tint: #363131;
+
+  /* Global Light Application Canvas Backgrounds */
+  --ion-background-color: #fffaf9;
+  --ion-background-color-rgb: 255, 250, 249;
+  --ion-text-color: #201a1a;
+  --ion-text-color-rgb: 32, 26, 26;
+
+  --ion-toolbar-background: #fef0f1;
+  --ion-toolbar-background-rgb: 254, 240, 241;
+
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-rgb: 255, 255, 255;
+}
